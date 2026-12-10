@@ -1,0 +1,9 @@
+.github/workflows/risk-gate.yml
+  ai_agent 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "7f97b3d986c1a48fb04010e0f9ae91429ce90201",
+  "prompts": {}
+}
