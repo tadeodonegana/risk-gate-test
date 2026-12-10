@@ -1,0 +1,9 @@
+db/migrations/002_add_users_email_index.sql
+  ai_agent 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "8833774779e1c0344ac5032c1c88f06ed2803e42",
+  "prompts": {}
+}
